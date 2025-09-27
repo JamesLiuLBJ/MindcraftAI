@@ -1,0 +1,22 @@
+{
+    "array":[
+        {
+            "bot": "Andy",
+            "taskType": "Build",
+            "buildParts":[
+                {
+                    "pos": "",
+                    "block": ""
+                }, 
+                {
+                    "pos": "",
+                    "blocl": ""
+                }
+            ]
+        },
+        {
+            "bot": "Andy",
+            "taskType": ""
+        }
+    ]
+}
